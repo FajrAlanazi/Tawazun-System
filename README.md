@@ -57,3 +57,8 @@ By integrating Operations Research (OR) and Machine Learning (ML), Tawazun activ
    `python phase1_mock_data.py`
 4. تشغيل لوحة التحكم (الداشبورد):
    `python -m streamlit run phase5_dashboard.py`
+
+---
+
+## License & Copyright
+Copyright © 2026 Fajr Atif Al-Anazi. All Rights Reserved.
